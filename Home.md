@@ -1,5 +1,7 @@
 Use the following command while writing or debugging tests:
+
 `npm run test`
+
 It opens a Chrome instance, allowing you to visually navigate the tests, put breakpoints, console.log-s and everything else that's needed during development.
 
 In CI environments, use the CLI version of the command:
